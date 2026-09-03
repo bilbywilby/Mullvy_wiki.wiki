@@ -1,6 +1,8 @@
 **Start**
 - [[Home]]
 - [[FAQ]]
+- [[Glossary]]
+- [[_status]]
 
 **Getting started**
 - [[Getting-started/Creating-an-account]]
@@ -31,5 +33,7 @@
 **Trust**
 - [[Trust/No-logging-policy]]
 - [[Trust/Audits]]
+- [[Trust/Primary-sources]]
 
+**About**
 - [[Contributing]]
