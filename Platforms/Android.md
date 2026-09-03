@@ -35,6 +35,8 @@ Top-level settings list, in order:
 
 ## VPN settings
 
+![Full VPN settings list](assets/img/android-05-vpn-settings.png)
+
 | Setting | Behavior |
 |---|---|
 | **Auto-connect & Lockdown mode** | Guided setup via Android system VPN settings — see walkthrough below |
@@ -204,3 +206,47 @@ Reached via Android's own system VPN settings (not the Mullvad app directly)
 without VPN** toggles (the same underlying Android settings referenced in
 the Auto-connect & Lockdown walkthrough above), and a **Forget VPN** option
 that removes the VPN profile from the system.
+
+## Additional screenshots
+
+Supporting detail views not embedded inline above — info popups, port-entry
+dialogs, and the custom API-access method form.
+
+![In-tunnel IPv6 info popup](assets/img/android-11-vpn-settings-ipv6-info.png)
+*"When this feature is enabled, IPv6 can be used alongside IPv4 in the VPN tunnel."*
+
+![WireGuard port list](assets/img/android-13-wireguard-port-list.png)
+![WireGuard custom port dialog](assets/img/android-14-wireguard-port-dialog.png)
+*Valid ranges: 53, 123, 4000-33433, 33565-51820, 52001-60000.*
+
+![Shadowsocks custom port dialog](assets/img/android-15-shadowsocks-port-dialog.png)
+*Full range 0-65535 accepted, but only 51900-51949 works on every server.*
+
+![UDP-over-TCP port list](assets/img/android-16-udp-over-tcp-port-list.png)
+*Fixed choices: Automatic, 80, 443, 5001.*
+
+![Quantum-resistant tunnel info popup](assets/img/android-17-quantum-resistant-info.png)
+*Explains the ~500 kiB per-tunnel-setup cost.*
+
+![Device IP version info popup](assets/img/android-18-device-ip-version-info.png)
+
+![MTU dialog](assets/img/android-19-mtu-dialog.png)
+*Valid range 1280-1420; the settings row itself only ever shows "Value: Default", never a number.*
+
+![Server IP override import options](assets/img/android-21-server-ip-override-import.png)
+*File or pasted-text import.*
+
+![API access info popup](assets/img/android-26-api-access-info.png)
+*Clarifies this covers API reachability, not general VPN traffic obfuscation.*
+
+![Direct method detail](assets/img/android-27-api-direct-method.png)
+![Mullvad Bridges method detail](assets/img/android-28-api-mullvad-bridges.png)
+![Encrypted DNS proxy method detail](assets/img/android-29-api-encrypted-dns-proxy.png)
+*Each method screen: Enable toggle, Test method (API reachable pass/fail), Use method.*
+
+![Encrypted DNS proxy info popup](assets/img/android-30-api-encrypted-dns-info.png)
+*Explains the DoH-based lookup via Quad9 or Cloudflare.*
+
+![Add custom API method — blank form](assets/img/android-31-api-add-method-blank.png)
+![Add custom API method — validation errors](assets/img/android-32-api-add-method-validation.png)
+*Shadowsocks is the only method type offered in the custom-add form; Name, Server, and Port are required.*
