@@ -1,3 +1,5 @@
+> ⚠️ **UNVERIFIED CONTENT BELOW.** This table was written from an untrusted pasted transcript, not from a live source check. Do not treat any date, auditor name, or scope claim below as fact until re-verified against mullvad.net.
+
 # Audits
 
 Mullvad subjects its apps, infrastructure, and payment systems to independent third-party audits. Reports published on [mullvad.net/en/blog](https://mullvad.net/en/blog) (tag: "External audits").
