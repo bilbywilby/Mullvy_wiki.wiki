@@ -38,3 +38,6 @@
 
 **About**
 - [[Contributing]]
+
+* **Profiles**
+  * [[High-Censorship & DPI Evasion|profiles/high-censorship]]
