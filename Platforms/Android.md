@@ -37,4 +37,60 @@ Top-level settings list, in order:
 
 | Setting | Behavior |
 |---|---|
-| **Auto-connect & Lockdown mode** 
+| **Auto-connect & Lockdown mode** | Guided setup via Android system VPN settings — see walkthrough below |
+
+## What's new in 2026.9-beta1 (release notes shown in-app)
+
+- Made the globe interactive, with support for pan, pinch-to-zoom, and fling
+- Added new multihop setting, "when needed", that automatically multihops if required
+- Improved search in Select location
+- Filters are split into entry and exit filters
+
+## API access
+
+How the **app itself talks to Mullvad's API** (login, fetching server lists) when the API servers are blocked — distinct from the tunnel's anti-censorship transport selection.
+
+| Method | What it does |
+|---|---|
+| **Auto-connect & Lockdown mode** | Guided setup via Android system VPN settings — see walkthrough below |
+| **Direct** | Ordinary direct connection to the API |
+| **Mullvad Bridges** | Routes API requests through Mullvad's own bridge infrastructure |
+| **Encrypted DNS proxy** | Proxy address retrieved from a DoH server (Quad9 or Cloudflare); uses your non-VPN IP if the VPN is off |
+
+Each method screen has **Enable method**, **Test method** (pass/fail "API reachable"), and **Use method** buttons. Custom methods via **Add** (Shadowsocks: Name, Server, Port, optional Password, Cipher).
+
+## Split tunneling
+
+Apps that bypass the tunnel. Warnings: split apps get no Internet under Lockdown mode, and *"Always keep in mind that split tunneling is a privacy risk."*
+
+Controls: **Enable** toggle, **Show system apps** toggle (off by default), searchable app list with `+` buttons.
+
+## Local network sharing
+
+Private IP ranges that bypass the tunnel when enabled: `10.0.0.0/8`, `172.16.0.0/12`, `192.168.0.0/16`, `169.254.0.0/16`, `fe80::/10`, `fc00::/7`.
+
+Incompatible with Lockdown mode; can make the device visible to others on the local network.
+
+## App icon disguise
+
+Changes the launcher icon and title. Disguises: **Mullvad VPN** (default), **Whack-a-mole**, **Ninja Mole**, **Weather**, **Notes**, **Browser**.
+
+## Report a problem
+
+Log file is anonymised and sent over an encrypted channel. Optional email, message body, unchecked "Include my account token" checkbox, and a **View app logs** preview button.
+
+## Interface
+
+![VPN Settings with In-tunnel IPv6](../assets/img/android-in-tunnel-ipv6.png)
+![Anti-censorship Transport Selection](../assets/img/android-obfuscation.png)
+![Device IP Version](../assets/img/android-device-ip-version.png)
+![MTU Dialog](../assets/img/android-mtu-dialog.png)
+![DNS Custom Server Validation](../assets/img/android-dns-add-server.png)
+
+## Advanced Screens
+
+![WireGuard Port Picker](../assets/img/android-wireguard-port.png)
+![WireGuard Port Valid Ranges](../assets/img/android-wireguard-port-ranges.png)
+![Shadowsocks Server Range Warning](../assets/img/android-shadowsocks-ports.png)
+![UDP-over-TCP Fixed Ports](../assets/img/android-udp-over-tcp.png)
+![Quantum-Resistant Tunnels Overhead](../assets/img/android-quantum-resistant.png)
