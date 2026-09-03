@@ -32,7 +32,7 @@ A: Credit card, PayPal, bank wire, cryptocurrency (BTC, XMR, Lightning), cash by
 A: WireGuard only. OpenVPN was removed on January 15, 2026.
 
 **Q: Does Mullvad log my activity?**  
-A: No. They operate a RAM-only, no-logging architecture. See [[Trust/No-logging-policy]].
+A: No. They operate a RAM-only, no-logging architecture. See [[Policies-and-trust/No-logging-policy]].
 
 **Q: What is the default MTU setting?**  
 A: 1380 (not 1420). Valid range: 1280–1420. See [[Advanced/MTU-tuning]].
@@ -43,7 +43,7 @@ A: Yes. Obfuscation options include LWO, QUIC, Shadowsocks, and UDP-over-TCP. Se
 ## Privacy
 
 **Q: What happened during the 2023 Swedish police raid?**  
-A: On April 18, 2023, officers from NOA visited the Gothenburg office with a search warrant intending to seize customer data. None existed; they left empty-handed. See [[Trust/No-logging-policy]].
+A: On April 18, 2023, officers from NOA visited the Gothenburg office with a search warrant intending to seize customer data. None existed; they left empty-handed. See [[Policies-and-trust/No-logging-policy]].
 
 **Q: What is DAITA?**  
 A: Defense Against AI-guided Traffic Analysis. Adds cover traffic to hide patterns in encrypted tunnel traffic. See [[Features/DAITA]].

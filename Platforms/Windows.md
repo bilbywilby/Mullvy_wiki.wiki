@@ -28,3 +28,6 @@ Some AV software may flag WireGuard drivers. Whitelist the Mullvad installation 
 - Desktop has full kernel-level controls (unlike mobile)
 
 *Settings verified against screenshots 2026-09.*
+
+
+<!-- TODO: capture real screenshots on this platform -->

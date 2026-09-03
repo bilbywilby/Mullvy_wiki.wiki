@@ -35,3 +35,6 @@ Enable auto-connect + lockdown at boot via systemd service. Perfect for servers 
 - Package manager install preferred over manual download
 
 *Settings verified against screenshots 2026-09.*
+
+
+<!-- TODO: capture real screenshots on this platform -->

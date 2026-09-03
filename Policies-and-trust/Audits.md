@@ -57,4 +57,4 @@ re-fetch https://mullvad.net/en/blog/tag/audits to catch entries this page
 might be missing, rather than trusting a cached copy of this table.
 
 ## See also
-[[Trust/No-logging-policy]] · [[Trust/Primary-sources]]
+[[Policies-and-trust/No-logging-policy]] · [[Policies-and-trust/Primary-sources]]

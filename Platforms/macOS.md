@@ -27,3 +27,6 @@ First launch triggers Apple's system extension approval dialog. Accept to allow 
 - Menu bar popover shows quick connection controls
 
 *Settings verified against screenshots 2026-09.*
+
+
+<!-- TODO: capture real screenshots on this platform -->

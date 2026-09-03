@@ -32,9 +32,9 @@
 - [[Advanced/Troubleshooting]]
 
 **Trust**
-- [[Trust/No-logging-policy]]
-- [[Trust/Audits]]
-- [[Trust/Primary-sources]]
+- [[Policies-and-trust/No-logging-policy]]
+- [[Policies-and-trust/Audits]]
+- [[Policies-and-trust/Primary-sources]]
 
 **About**
 - [[Contributing]]

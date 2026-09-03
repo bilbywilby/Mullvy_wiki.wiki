@@ -25,7 +25,7 @@ A Sweden-based VPN known for radical anonymity: **no email, no username, no pass
 | DAITA — anti-AI traffic analysis | [[Features/DAITA]] |
 | Post-quantum tunnels | [[Features/Quantum-resistant-tunnels]] |
 | Obfuscation toolbox for censored networks | [[Features/Obfuscation]] |
-| No-logging policy & 2023 raid | [[Trust/No-logging-policy]] |
+| No-logging policy & 2023 raid | [[Policies-and-trust/No-logging-policy]] |
 
 ## Where to Start
 
