@@ -94,3 +94,113 @@ Log file is anonymised and sent over an encrypted channel. Optional email, messa
 ![Shadowsocks Server Range Warning](../assets/img/android-shadowsocks-ports.png)
 ![UDP-over-TCP Fixed Ports](../assets/img/android-udp-over-tcp.png)
 ![Quantum-Resistant Tunnels Overhead](../assets/img/android-quantum-resistant.png)
+
+## What's new in 2026.9-beta1 (release notes shown in-app)
+
+- Made the globe interactive, with support for pan, pinch-to-zoom, and fling
+- Added new multihop setting, "when needed", that will automatically
+  multihop if required (this is the mode documented above)
+- Improved search in Select location
+- Filters are split into entry and exit filters
+
+## API access
+
+A distinct mechanism from the VPN tunnel's own Anti-censorship transport
+selection — this one covers how the **app itself talks to Mullvad's API**
+(login, fetching server lists) when the VPN isn't connected or when API
+servers specifically are blocked, separately from your actual VPN traffic.
+In-app description: *"Manage and add custom methods to access the Mullvad
+API... On some networks, where various types of censorship are being used,
+the API servers might not be directly reachable. This feature allows you to
+circumvent that censorship by adding custom ways to access the API via
+proxies and similar methods."*
+
+Built-in methods, each independently toggleable and testable:
+
+| Method | What it does |
+|---|---|
+| **Direct** | Ordinary direct connection to the API |
+| **Mullvad Bridges** | Routes API requests through Mullvad's own bridge infrastructure |
+| **Encrypted DNS proxy** | *"the app will communicate with our Mullvad API through a proxy address. It does this by retrieving an address from a DNS over HTTPS (DoH) server and then using that to reach our API servers. If you are not connected to our VPN, then the Encrypted DNS proxy will use your own non-VPN IP when connecting. The DoH servers are hosted by one of the following providers: Quad9 or Cloudflare."* |
+
+Each method screen has **Enable method**, **Test method** (returns an "API
+reachable" pass/fail result), and **Use method** buttons. A custom method
+can also be added via the **Add** button — the form shown offers Shadowsocks
+as a type, with fields for Name, Server, Port, optional Password, and
+Cipher (default "none").
+
+## Split tunneling
+
+In-app description: *"Lets you select apps that should access the Internet
+directly without going through the VPN tunnel."* Two warnings shown
+directly in the UI: *"If 'Block connections without VPN' is enabled, split
+apps will not have Internet."* and *"Always keep in mind that split
+tunneling is a privacy risk."*
+
+Controls: an **Enable** toggle, a **Show system apps** toggle (off by
+default, hiding OS-level packages from the list), then a searchable list of
+installed apps each with a `+` button to add them to the split-tunnel
+exclusion list.
+
+## Local network sharing (detail)
+
+Beyond the toggle described in the VPN settings table above, the screen
+includes an expandable **"How it works"** section:
+
+*"The app allows local multicast and broadcast network traffic, as well as
+traffic to and from private IP ranges, to bypass the VPN tunnel."*
+
+Private IP ranges explicitly listed as bypassing the tunnel when this is
+enabled:
+```
+10.0.0.0/8
+172.16.0.0/12
+192.168.0.0/16
+169.254.0.0/16
+fe80::/10
+fc00::/7
+```
+
+The setting screen also repeats the anonymity warning: enabling this on
+public or untrusted networks can make the device visible to others on that
+network, and it's incompatible with "Block connections without VPN"
+(Lockdown mode).
+
+## App icon disguise
+
+Under app settings — lets you change the app's launcher icon and title
+without affecting notification icons. In-app warning: *"The app will close
+automatically and needs to be manually opened again after selecting a new
+icon and title... If the icon and title is still not changed after the app
+has closed, please try restarting the device."*
+
+Preset disguises shown: **Mullvad VPN** (default), **Whack-a-mole**, **Ninja
+Mole**, **Weather**, **Notes**, **Browser** — each swaps both the icon and
+the displayed app name on the home screen.
+
+## Notifications
+
+Single setting: **Show location in notification** (toggle). A **Notification
+settings** button links out to Android's own system notification settings
+for the app.
+
+## Report a problem
+
+In-app description: *"To help you more effectively, your app's log file
+will be attached to this message. Your data will remain secure and private,
+as it is anonymised before being sent over an encrypted channel."*
+
+Fields: optional email, a message body (placeholder text requests English or
+Swedish and the country you're connecting from), and a checkbox — *"Include
+my account token for faster help with payment or account related issues"*
+(unchecked by default). A **View app logs** button lets you inspect what
+would be sent before hitting **Send**.
+
+## System VPN profile management
+
+Reached via Android's own system VPN settings (not the Mullvad app directly)
+— tapping the Mullvad VPN entry there shows: installed **Version**
+(matches the in-app version), **Always-on VPN** and **Block connections
+without VPN** toggles (the same underlying Android settings referenced in
+the Auto-connect & Lockdown walkthrough above), and a **Forget VPN** option
+that removes the VPN profile from the system.
