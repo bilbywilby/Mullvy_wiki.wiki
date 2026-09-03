@@ -18,6 +18,7 @@
 
 **Features**
 - [[Features/WireGuard]]
+- [[Features/Quantum-resistant-tunnels]]
 - [[Features/Multihop]]
 - [[Features/DAITA]]
 - [[Features/Obfuscation]]
