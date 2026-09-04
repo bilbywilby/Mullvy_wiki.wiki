@@ -36,3 +36,12 @@ A Sweden-based VPN known for radical anonymity: **no email, no username, no pass
 
 ---
 <sub>Content: CC BY-SA 4.0 · Unofficial wiki · Structure updated 2026-09</sub>
+
+
+## Deployment Profiles
+Ensure your connection matches your threat model using our standardized configurations:
+* [[High-Censorship & DPI Evasion|profiles/high-censorship]]
+* [[Multi-Hop & High Privacy|profiles/maximum-privacy]]
+* [[Network-Wide Router Deployment (OpenWrt)|profiles/router-openwrt]]
+
+Verify your active tunnel utilizing the [Verification Script](profiles/verification/verify_vpn.sh).

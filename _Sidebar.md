@@ -41,3 +41,4 @@
 
 * **Profiles**
   * [[High-Censorship & DPI Evasion|profiles/high-censorship]]
+  * [[Network-Wide Router Deployment|profiles/router-openwrt]]

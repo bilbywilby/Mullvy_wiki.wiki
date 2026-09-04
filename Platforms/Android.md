@@ -250,3 +250,43 @@ dialogs, and the custom API-access method form.
 ![Add custom API method — blank form](assets/img/android-31-api-add-method-blank.png)
 ![Add custom API method — validation errors](assets/img/android-32-api-add-method-validation.png)
 *Shadowsocks is the only method type offered in the custom-add form; Name, Server, and Port are required.*
+
+## DAITA
+
+Defense Against AI-guided Traffic Analysis (DAITA) obfuscates network packet sizes and timing patterns to defend against side-channel traffic analysis.
+
+* **Trade-off:** Increases bandwidth usage and CPU consumption.
+* **Requirement:** Supported WireGuard servers.
+
+## Multihop
+
+Routes traffic through an entry server and an exit server in distinct jurisdictions.
+
+* **Primary Use:** Hides the egress location from the ingress network provider.
+* **Trade-off:** Adds latency equal to the round-trip time between entry and exit nodes.
+
+### Auto-connect & Lockdown mode (guided setup)
+
+Ensures all device traffic stays inside the encrypted tunnel across network transitions.
+
+1. Enable **Auto-connect** in Mullvad settings.
+2. Open Android **System Settings** > **Network & internet** > **VPN**.
+3. Select the gear icon next to Mullvad and toggle **Always-on VPN** and **Block connections without VPN**.
+
+### Anti-censorship (transport selection)
+
+Bypasses network filtering and Deep Packet Inspection (DPI) when standard WireGuard (UDP 51820) is throttled or dropped.
+
+* **Shadowsocks:** Wraps WireGuard traffic inside an obfuscated proxy layer.
+* **UDP-over-TCP:** Converts UDP packets into standard TCP traffic over port 443 or 80.
+
+### DNS settings
+
+Customizes domain name resolution and active content filtering.
+
+* **Content Blockers:** Toggles server-side blocking for ads, trackers, malware, adult content, and gambling.
+* **Custom DNS:** Allows specifying upstream DoH (DNS over HTTPS) or DoT (DNS over TLS) resolvers.
+
+### Server IP override
+
+Hardcodes fallback IP addresses for API communication and server handshakes when DNS resolution is poisoned or unreachable.

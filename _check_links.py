@@ -15,7 +15,7 @@ for root, _, names in os.walk("."):
         if n.endswith(WIKI_EXT) and not n.startswith("_"):
             files.append(os.path.join(root, n))
 
-wl = re.compile(r"\[\[([^\]]+)\]\]")
+wl = re.compile(r"\[\[(?:[^|\]]*\|)?([^\]]+)\]\]")
 ver = re.compile(r"Last verified:\s*(\d{4})-(\d{2})")
 
 errors, warnings = [], []
